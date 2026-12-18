@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Trip Torture</string>
+    <string name="tagline">Your dream vacation. Our unnecessary attitude.</string>
+    <string name="hero_headline">YOUR LIFE IS BORING.\nYOUR TRAVEL PLANS DON\'T HAVE TO BE.</string>
+    <string name="hero_subheading">Discover places, spend money, collect memories and pretend your responsibilities don\'t exist.</string>
+    <string name="footer_roast">Thanks for wasting your time here. At least you planned a vacation.</string>
+    <string name="wishlist_empty_roast">Your wishlist is empty. Even your dreams need some effort.</string>
+    <string name="simulated_disclaimer">Simulated Competition Booking • No real payment or reservation was made.</string>
+</resources>

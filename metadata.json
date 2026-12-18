@@ -1,0 +1,6 @@
+{
+  "name": "Trip Torture",
+  "description": "A sarcastic, dark-themed travel booking platform with witty English and Marathi-English attitude.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

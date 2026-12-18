@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+:root {
+  --tt-obsidian: #101116;
+  --tt-charcoal: #161920;
+  --tt-emerald: #075B50;
+  --tt-lime: #C7F464;
+  --tt-coral: #FF695A;
+  --tt-lavender: #B9A5FF;
+  --tt-ivory: #F3EFE5;
+  --tt-slate: #858B98;
+}
+
+@theme {
+  --font-display: "Syne", system-ui, sans-serif;
+  --font-serif-editorial: "Instrument Serif", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  background-color: var(--tt-obsidian);
+  color: var(--tt-ivory);
+}
+
+.font-display {
+  font-family: "Syne", system-ui, sans-serif;
+}
+
+.font-editorial {
+  font-family: "Instrument Serif", Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: "JetBrains Mono", monospace;
+}
+
+.editorial-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(22, 25, 32, 0.88),
+    rgba(16, 17, 22, 0.96)
+  );
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(243, 239, 229, 0.1);
+}
+
+.emerald-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(7, 91, 80, 0.42),
+    rgba(16, 17, 22, 0.94)
+  );
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(199, 244, 100, 0.22);
+}
+
+.editorial-card {
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 280ms ease, box-shadow 320ms ease;
+}
+
+.editorial-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(199, 244, 100, 0.45);
+  box-shadow: 0 24px 48px -18px rgba(0, 0, 0, 0.85);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes popSuccess {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  70% {
+    transform: scale(1.08);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-pop-success {
+  animation: popSuccess 480ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--tt-obsidian);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #272b36;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--tt-lime);
+}
